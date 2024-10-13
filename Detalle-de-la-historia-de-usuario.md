@@ -1,4 +1,4 @@
-## Historia de usuario detallada
+## HU07: Consultar el listado de películas
 
 | Identificador           | HU014                  | 
 |-------------------------|--------------------------------| 
