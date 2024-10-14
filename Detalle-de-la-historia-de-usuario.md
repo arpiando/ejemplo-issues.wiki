@@ -2,7 +2,7 @@
 
 | Elemento           | Descripción                    | 
 |-------------------------|--------------------------------| 
-| Consultar el listado de películas | Crear apuesta                   |  
+| Consultar el listado de películas | Como usuario visitante quiero navegar el listado de películas de la aplicación para descubrir nuevas películas de interés. |  
 | Criterios de aceptación | * El campo _Valor_ no debe estar vacío. | 
 |  | * La apuesta debe quedar asociada a un competidor existente en el sistema | 
 |  | * La apuesta debe quedar asociada a un apostador existente en el sistema | 
