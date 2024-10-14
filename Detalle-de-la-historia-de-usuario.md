@@ -1,12 +1,17 @@
-## HU07: Consultar el listado de películas
+## Historia de usuario detallada
 
-| Identificador           | HU014                  | 
+| Identificador           | HU001                    | 
 |-------------------------|--------------------------------| 
-| Nombre                  | Listar apostadores                   | 
-| Descripción             | Como usuario administrador quiero listar los apostador para administrar sus informaciones.              | 
-| Criterios de aceptación | * La ventana debe mostrar una lista con los apostadores registrados en el sistema.  <br>* La ventana debe mostrar el nombre de los apostadores. <br> * La ventana debe tener una opción para editar la información del apostador. <br> * La ventana debe tener una opción para borrar un apostador si no tiene una apuesta o carrera asociada. <br> * La ventana debe deshabilitar la opción de borrar un apostador si este contiene una apuesta o carrera asociada. <br> * La ventana debe mostrar la lista de apostadores en orden alfabetico en base al nombre de los apostadores. <br>   | 
-| Mockups                 | ![image](https://github.com/user-attachments/assets/fabbe5e3-747a-44b5-bca9-fe48fe01c074)                 | 
-| Autor                   | Fabrizio Cucina                     | 
+| Nombre                  | Crear apuesta                   | 
+| Descripción             | Como usuario administrador quiero crear una nueva apuesta para asociarla a un competidor y carrera existente              | 
+| Criterios de aceptación | * El campo _Valor_ no debe estar vacío. | 
+|  | * La apuesta debe quedar asociada a un competidor existente en el sistema | 
+|  | * La apuesta debe quedar asociada a un apostador existente en el sistema | 
+|  | * Al seleccionar la opción _Añadir Apuesta_ en la pantalla de _Apuestas_ se debe abrir una ventana para digitar el valor de la apuesta, seleccionar el competidor existente en el sistema y seleccionar el apostador existente en el sistema | 
+|  | Corrección: * El valor ingresado no de debe ser negativo |
+|  | Corrección: * El valor ingresado debe ser un número decimal |
+| Mockups                 | <img width="173" alt="image" src="https://github.com/user-attachments/assets/88d9eb61-a417-4c6d-8a05-06252e3de045">                  | 
+| Autor                   | Andrés Romero                      | 
 
 
 
@@ -14,10 +19,10 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por | Solucionado |
 |---------------|------------------|---------------|-------------|
-| Completo      | La historia cuenta con funcionalidades, mockup y criterios de aceptación, sin embargo, no está completa, ya que la lista debe ser ordenada alfabéticamente por nombre del apostador. | Andrés Romero     | Si |
-| Consistente   | La historia es consistente ya que no presenta contradicciones o inconsistencias. | Andrés Romero      | Si |
-| Negociable    | La historia es negociable, es deseable para el usuario, permite ver de manera compacta la información de los apostadores. | Andrés Romero      | Si |
-| Valiosa       | Es una historia valiosa, porque da la oportunidad de obtener una visión genérica de los apostadores registrados en el sistema. | Andrés Romero      | Si |
-| Estimable     | La historia es estimable, permite estimar el esfuerzo para desarrollarla. | Andrés Romero      | Si |
-| Pequeña       | La historia se puede desarrollar perfectamente en dos días por una o dos personas. | Andrés Romero      | Si |
-| Comprobable   | La descripción de la historia y los criterios de aceptación son suficientes para comprobar la correcta ejecución de la historia. | Andrés Romero      | Si |
+| Completo      | La historia cubre los aspectos esenciales en la creación de una apuesta, sin embargo no tiene como criterio la validación del monto a apostar ya sea un numero positivo (mayor a 0) o un monto entero o decimal.  | Fabrizio Cucina     | Si |
+| Consistente   | La historia es consistente ya que asegura que los campos solo se puedan crear si existe un competidor y apostador asociado a la apuesta, además del valor| Fabrizio Cucina      | Si |
+| Negociable    | la historia es negociable ya que puede fácilmente el modificar algún valor o atributo necesario para la creación de una apuesta. | Fabrizio Cucina      | Si |
+| Valiosa       | La historia es valiosa ya que permite cubrir un aspecto fundamental de la aplicación, que es poder crear apuestas. Haciendo rentable el negocio. | Fabrizio Cucina     | Si |
+| Estimable     | La historia es estimable ya que la historia y las tareas son claras y concretas. | Fabrizio Cucina      | Si |
+| Pequeña       | La historia es pequena y manejable, ya que se enfoca en la creacion de una apuesta y no en otros aspectos relacionados. | Fabrizio Cucina     | Si |
+| Comprobable   | la historia es comprobable ya que al momento de escribir una apuesta , esta sale reflejado en la lista de apuestas. | Fabrizio Cucina      | Si |
