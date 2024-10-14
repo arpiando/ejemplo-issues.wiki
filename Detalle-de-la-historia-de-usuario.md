@@ -1,6 +1,6 @@
-## Historia de usuario detallada
+## HU07: Consultar el listado de películas
 
-| Identificador           | HU001                    | 
+| Elemento           | Descripción                    | 
 |-------------------------|--------------------------------| 
 | Nombre                  | Crear apuesta                   | 
 | Descripción             | Como usuario administrador quiero crear una nueva apuesta para asociarla a un competidor y carrera existente              | 
